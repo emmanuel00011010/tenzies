@@ -1,0 +1,109 @@
+@import "/src/css/root.css";
+@font-face {
+    font-family: 'madiosa';
+    src: url('/src/assets/Madiosa.ttf');
+    font-weight: 400;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  padding: 30px;
+  background-color: var(--eerie-black-90);
+  font-size: 16px;
+  font-family: madiosa;
+}
+
+main {
+  max-width: 768px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 30px;
+  background-color: var(--white-smoke);
+  border-radius: 10px;
+}
+
+h1 {
+  padding: 0;
+  margin: 0;
+  font-size: 3rem;
+  color: var(--soft-black);
+  text-align: center;
+}
+
+p {
+  font-size: 1rem;
+  color: var(--soft-black);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+section.dice-container {
+  display: grid;
+  grid-template: auto auto / repeat(5, 1fr);
+  gap: 40px auto;
+  gap: 10px;
+  justify-items: center;
+}
+
+section > button {
+  max-width: 70px;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-color: var(--white-smoke);
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px var(--soft-black-25);
+  font-family: madiosa;
+  font-size: 2rem;
+}
+
+section > button.held {
+  background-color: var(--forest-green);
+  color: var(--white-smoke);
+}
+
+.rollbtn-container {
+  width: 100%;
+  padding: 30px;
+}
+
+.rollbtn-container > button {
+  display: block;
+  margin: 0 auto;
+  margin-top: 30px;
+  padding: 20px;
+  max-width: 200px;
+  width: 100%;
+  aspect-ratio: 16 / 6;
+  background-color: var(--indigo);
+  border-radius: 5px;
+  border: none;
+  font-family: madiosa;
+  font-size: 1.5rem;
+  color: var(--white-smoke);
+}
+
+.playing > article {
+  display: none;
+}
+
+.won > article {
+  width: 100%;
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+  text-align: center;
+  margin: 50px 0;
+  padding: 100px;
+  background-color: var(--light-yellow-75);
+  font-size: 3rem;
+  color: var(--dodger-blue);
+}

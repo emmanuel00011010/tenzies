@@ -1,0 +1,483 @@
+:root{
+/* BLACK */
+
+/* Soft Black */
+--soft-black: rgba(28, 28, 28, 1);
+--soft-black-90: rgba(28, 28, 28, 0.9);
+--soft-black-75: rgba(28, 28, 28, 0.75);
+--soft-black-50: rgba(28, 28, 28, 0.5);
+--soft-black-25: rgba(28, 28, 28, 0.25);
+--soft-black-10: rgba(28, 28, 28, 0.1);
+
+/* Smoke Black */
+--smoke-black: rgba(24, 24, 24, 1);
+--smoke-black-90: rgba(24, 24, 24, 0.9);
+--smoke-black-75: rgba(24, 24, 24, 0.75);
+--smoke-black-50: rgba(24, 24, 24, 0.5);
+--smoke-black-25: rgba(24, 24, 24, 0.25);
+--smoke-black-10: rgba(24, 24, 24, 0.1);
+
+/* Eerie Black */
+--eerie-black: rgba(27, 27, 27, 1);
+--eerie-black-90: rgba(27, 27, 27, 0.9);
+--eerie-black-75: rgba(27, 27, 27, 0.75);
+--eerie-black-50: rgba(27, 27, 27, 0.5);
+--eerie-black-25: rgba(27, 27, 27, 0.25);
+--eerie-black-10: rgba(27, 27, 27, 0.1);
+
+/* Rich Black */
+--rich-black: rgba(16, 16, 16, 1);
+--rich-black-90: rgba(16, 16, 16, 0.9);
+--rich-black-75: rgba(16, 16, 16, 0.75);
+--rich-black-50: rgba(16, 16, 16, 0.5);
+--rich-black-25: rgba(16, 16, 16, 0.25);
+--rich-black-10: rgba(16, 16, 16, 0.1);
+
+/* Near Black */
+--near-black: rgba(8, 8, 8, 1);
+--near-black-90: rgba(8, 8, 8, 0.9);
+--near-black-75: rgba(8, 8, 8, 0.75);
+--near-black-50: rgba(8, 8, 8, 0.5);
+--near-black-25: rgba(8, 8, 8, 0.25);
+--near-black-10: rgba(8, 8, 8, 0.1);
+
+/* Black */
+--black: rgba(0, 0, 0, 1);
+--black-90: rgba(0, 0, 0, 0.9);
+--black-75: rgba(0, 0, 0, 0.75);
+--black-50: rgba(0, 0, 0, 0.5);
+--black-25: rgba(0, 0, 0, 0.25);
+--black-10: rgba(0, 0, 0, 0.1);
+
+/* WHITE */
+
+/* White */
+--white: rgba(255, 255, 255, 1);
+--white-90: rgba(255, 255, 255, 0.9);
+--white-75: rgba(255, 255, 255, 0.75);
+--white-50: rgba(255, 255, 255, 0.5);
+--white-25: rgba(255, 255, 255, 0.25);
+--white-10: rgba(255, 255, 255, 0.1);
+
+/* Snow */
+--snow: rgba(255, 250, 250, 1);
+--snow-90: rgba(255, 250, 250, 0.9);
+--snow-75: rgba(255, 250, 250, 0.75);
+--snow-50: rgba(255, 250, 250, 0.5);
+--snow-25: rgba(255, 250, 250, 0.25);
+--snow-10: rgba(255, 250, 250, 0.1);
+
+/* Ghost White */
+--ghost-white: rgba(248, 248, 255, 1);
+--ghost-white-90: rgba(248, 248, 255, 0.9);
+--ghost-white-75: rgba(248, 248, 255, 0.75);
+--ghost-white-50: rgba(248, 248, 255, 0.5);
+--ghost-white-25: rgba(248, 248, 255, 0.25);
+--ghost-white-10: rgba(248, 248, 255, 0.1);
+
+/* White Smoke */
+--white-smoke: rgba(245, 245, 245, 1);
+--white-smoke-90: rgba(245, 245, 245, 0.9);
+--white-smoke-75: rgba(245, 245, 245, 0.75);
+--white-smoke-50: rgba(245, 245, 245, 0.5);
+--white-smoke-25: rgba(245, 245, 245, 0.25);
+--white-smoke-10: rgba(245, 245, 245, 0.1);
+
+/* Ivory White */
+--ivory-white: rgba(255, 255, 240, 1);
+--ivory-white-90: rgba(255, 255, 240, 0.9);
+--ivory-white-75: rgba(255, 255, 240, 0.75);
+--ivory-white-50: rgba(255, 255, 240, 0.5);
+--ivory-white-25: rgba(255, 255, 240, 0.25);
+--ivory-white-10: rgba(255, 255, 240, 0.1);
+
+/* Off White */
+--off-white: rgba(250, 250, 250, 1);
+--off-white-90: rgba(250, 250, 250, 0.9);
+--off-white-75: rgba(250, 250, 250, 0.75);
+--off-white-50: rgba(250, 250, 250, 0.5);
+--off-white-25: rgba(250, 250, 250, 0.25);
+--off-white-10: rgba(250, 250, 250, 0.1);
+
+/* Near White */
+--near-white: rgba(240, 240, 240, 1);
+--near-white-90: rgba(240, 240, 240, 0.9);
+--near-white-75: rgba(240, 240, 240, 0.75);
+--near-white-50: rgba(240, 240, 240, 0.5);
+--near-white-25: rgba(240, 240, 240, 0.25);
+--near-white-10: rgba(240, 240, 240, 0.1);
+
+/* RED */
+
+/* Light Red */
+--light-red: rgba(255, 102, 102, 1);
+--light-red-90: rgba(255, 102, 102, 0.9);
+--light-red-75: rgba(255, 102, 102, 0.75);
+--light-red-50: rgba(255, 102, 102, 0.5);
+--light-red-25: rgba(255, 102, 102, 0.25);
+--light-red-10: rgba(255, 102, 102, 0.1);
+
+/* Red */
+--red: rgba(255, 0, 0, 1);
+--red-90: rgba(255, 0, 0, 0.9);
+--red-75: rgba(255, 0, 0, 0.75);
+--red-50: rgba(255, 0, 0, 0.5);
+--red-25: rgba(255, 0, 0, 0.25);
+--red-10: rgba(255, 0, 0, 0.1);
+
+/* Dark Red */
+--dark-red: rgba(204, 0, 0, 1);
+--dark-red-90: rgba(204, 0, 0, 0.9);
+--dark-red-75: rgba(204, 0, 0, 0.75);
+--dark-red-50: rgba(204, 0, 0, 0.5);
+--dark-red-25: rgba(204, 0, 0, 0.25);
+--dark-red-10: rgba(204, 0, 0, 0.1);
+
+/* Crimson */
+--crimson: rgba(220, 20, 60, 1);
+--crimson-90: rgba(220, 20, 60, 0.9);
+--crimson-75: rgba(220, 20, 60, 0.75);
+--crimson-50: rgba(220, 20, 60, 0.5);
+--crimson-25: rgba(220, 20, 60, 0.25);
+--crimson-10: rgba(220, 20, 60, 0.1);
+
+/* Scarlet */
+--scarlet: rgba(255, 36, 0, 1);
+--scarlet-90: rgba(255, 36, 0, 0.9);
+--scarlet-75: rgba(255, 36, 0, 0.75);
+--scarlet-50: rgba(255, 36, 0, 0.5);
+--scarlet-25: rgba(255, 36, 0, 0.25);
+--scarlet-10: rgba(255, 36, 0, 0.1);
+
+/* Maroon */
+--maroon: rgba(128, 0, 0, 1);
+--maroon-90: rgba(128, 0, 0, 0.9);
+--maroon-75: rgba(128, 0, 0, 0.75);
+--maroon-50: rgba(128, 0, 0, 0.5);
+--maroon-25: rgba(128, 0, 0, 0.25);
+--maroon-10: rgba(128, 0, 0, 0.1);
+
+/* ORANGE */
+
+/* Light Orange */
+--light-orange: rgba(255, 204, 153, 1);
+--light-orange-90: rgba(255, 204, 153, 0.9);
+--light-orange-75: rgba(255, 204, 153, 0.75);
+--light-orange-50: rgba(255, 204, 153, 0.5);
+--light-orange-25: rgba(255, 204, 153, 0.25);
+--light-orange-10: rgba(255, 204, 153, 0.1);
+
+/* Orange */
+--orange: rgba(255, 165, 0, 1);
+--orange-90: rgba(255, 165, 0, 0.9);
+--orange-75: rgba(255, 165, 0, 0.75);
+--orange-50: rgba(255, 165, 0, 0.5);
+--orange-25: rgba(255, 165, 0, 0.25);
+--orange-10: rgba(255, 165, 0, 0.1);
+
+/* Dark Orange */
+--dark-orange: rgba(255, 140, 0, 1);
+--dark-orange-90: rgba(255, 140, 0, 0.9);
+--dark-orange-75: rgba(255, 140, 0, 0.75);
+--dark-orange-50: rgba(255, 140, 0, 0.5);
+--dark-orange-25: rgba(255, 140, 0, 0.25);
+--dark-orange-10: rgba(255, 140, 0, 0.1);
+
+/* Coral */
+--coral: rgba(255, 127, 80, 1);
+--coral-90: rgba(255, 127, 80, 0.9);
+--coral-75: rgba(255, 127, 80, 0.75);
+--coral-50: rgba(255, 127, 80, 0.5);
+--coral-25: rgba(255, 127, 80, 0.25);
+--coral-10: rgba(255, 127, 80, 0.1);
+
+/* Tangerine */
+--tangerine: rgba(242, 133, 0, 1);
+--tangerine-90: rgba(242, 133, 0, 0.9);
+--tangerine-75: rgba(242, 133, 0, 0.75);
+--tangerine-50: rgba(242, 133, 0, 0.5);
+--tangerine-25: rgba(242, 133, 0, 0.25);
+--tangerine-10: rgba(242, 133, 0, 0.1);
+
+/* Burnt Orange */
+--burnt-orange: rgba(204, 85, 0, 1);
+--burnt-orange-90: rgba(204, 85, 0, 0.9);
+--burnt-orange-75: rgba(204, 85, 0, 0.75);
+--burnt-orange-50: rgba(204, 85, 0, 0.5);
+--burnt-orange-25: rgba(204, 85, 0, 0.25);
+--burnt-orange-10: rgba(204, 85, 0, 0.1);
+
+/* YELLOW */
+
+/* Light Yellow */
+--light-yellow: rgba(255, 255, 153, 1);
+--light-yellow-90: rgba(255, 255, 153, 0.9);
+--light-yellow-75: rgba(255, 255, 153, 0.75);
+--light-yellow-50: rgba(255, 255, 153, 0.5);
+--light-yellow-25: rgba(255, 255, 153, 0.25);
+--light-yellow-10: rgba(255, 255, 153, 0.1);
+
+/* Yellow */
+--yellow: rgba(255, 255, 0, 1);
+--yellow-90: rgba(255, 255, 0, 0.9);
+--yellow-75: rgba(255, 255, 0, 0.75);
+--yellow-50: rgba(255, 255, 0, 0.5);
+--yellow-25: rgba(255, 255, 0, 0.25);
+--yellow-10: rgba(255, 255, 0, 0.1);
+
+/* Gold */
+--gold: rgba(255, 215, 0, 1);
+--gold-90: rgba(255, 215, 0, 0.9);
+--gold-75: rgba(255, 215, 0, 0.75);
+--gold-50: rgba(255, 215, 0, 0.5);
+--gold-25: rgba(255, 215, 0, 0.25);
+--gold-10: rgba(255, 215, 0, 0.1);
+
+/* Lemon */
+--lemon: rgba(255, 244, 79, 1);
+--lemon-90: rgba(255, 244, 79, 0.9);
+--lemon-75: rgba(255, 244, 79, 0.75);
+--lemon-50: rgba(255, 244, 79, 0.5);
+--lemon-25: rgba(255, 244, 79, 0.25);
+--lemon-10: rgba(255, 244, 79, 0.1);
+
+/* Mustard */
+--mustard: rgba(255, 219, 88, 1);
+--mustard-90: rgba(255, 219, 88, 0.9);
+--mustard-75: rgba(255, 219, 88, 0.75);
+--mustard-50: rgba(255, 219, 88, 0.5);
+--mustard-25: rgba(255, 219, 88, 0.25);
+--mustard-10: rgba(255, 219, 88, 0.1);
+
+/* Dark Yellow */
+--dark-yellow: rgba(204, 204, 0, 1);
+--dark-yellow-90: rgba(204, 204, 0, 0.9);
+--dark-yellow-75: rgba(204, 204, 0, 0.75);
+--dark-yellow-50: rgba(204, 204, 0, 0.5);
+--dark-yellow-25: rgba(204, 204, 0, 0.25);
+--dark-yellow-10: rgba(204, 204, 0, 0.1);
+
+/* GREEN */
+
+/* Light Green */
+--light-green: rgba(144, 238, 144, 1);
+--light-green-90: rgba(144, 238, 144, 0.9);
+--light-green-75: rgba(144, 238, 144, 0.75);
+--light-green-50: rgba(144, 238, 144, 0.5);
+--light-green-25: rgba(144, 238, 144, 0.25);
+--light-green-10: rgba(144, 238, 144, 0.1);
+
+/* Green */
+--green: rgba(0, 128, 0, 1);
+--green-90: rgba(0, 128, 0, 0.9);
+--green-75: rgba(0, 128, 0, 0.75);
+--green-50: rgba(0, 128, 0, 0.5);
+--green-25: rgba(0, 128, 0, 0.25);
+--green-10: rgba(0, 128, 0, 0.1);
+
+/* Lime */
+--lime: rgba(0, 255, 0, 1);
+--lime-90: rgba(0, 255, 0, 0.9);
+--lime-75: rgba(0, 255, 0, 0.75);
+--lime-50: rgba(0, 255, 0, 0.5);
+--lime-25: rgba(0, 255, 0, 0.25);
+--lime-10: rgba(0, 255, 0, 0.1);
+
+/* Forest Green */
+--forest-green: rgba(34, 139, 34, 1);
+--forest-green-90: rgba(34, 139, 34, 0.9);
+--forest-green-75: rgba(34, 139, 34, 0.75);
+--forest-green-50: rgba(34, 139, 34, 0.5);
+--forest-green-25: rgba(34, 139, 34, 0.25);
+--forest-green-10: rgba(34, 139, 34, 0.1);
+
+/* Olive */
+--olive: rgba(128, 128, 0, 1);
+--olive-90: rgba(128, 128, 0, 0.9);
+--olive-75: rgba(128, 128, 0, 0.75);
+--olive-50: rgba(128, 128, 0, 0.5);
+--olive-25: rgba(128, 128, 0, 0.25);
+--olive-10: rgba(128, 128, 0, 0.1);
+
+/* Emerald */
+--emerald: rgba(80, 200, 120, 1);
+--emerald-90: rgba(80, 200, 120, 0.9);
+--emerald-75: rgba(80, 200, 120, 0.75);
+--emerald-50: rgba(80, 200, 120, 0.5);
+--emerald-25: rgba(80, 200, 120, 0.25);
+--emerald-10: rgba(80, 200, 120, 0.1);
+
+/* Mint */
+--mint: rgba(152, 255, 152, 1);
+--mint-90: rgba(152, 255, 152, 0.9);
+--mint-75: rgba(152, 255, 152, 0.75);
+--mint-50: rgba(152, 255, 152, 0.5);
+--mint-25: rgba(152, 255, 152, 0.25);
+--mint-10: rgba(152, 255, 152, 0.1);
+
+/* Dark Green */
+--dark-green: rgba(0, 100, 0, 1);
+--dark-green-90: rgba(0, 100, 0, 0.9);
+--dark-green-75: rgba(0, 100, 0, 0.75);
+--dark-green-50: rgba(0, 100, 0, 0.5);
+--dark-green-25: rgba(0, 100, 0, 0.25);
+--dark-green-10: rgba(0, 100, 0, 0.1);
+
+/* BLUE */
+
+/* Light Blue */
+--light-blue: rgba(173, 216, 230, 1);
+--light-blue-90: rgba(173, 216, 230, 0.9);
+--light-blue-75: rgba(173, 216, 230, 0.75);
+--light-blue-50: rgba(173, 216, 230, 0.5);
+--light-blue-25: rgba(173, 216, 230, 0.25);
+--light-blue-10: rgba(173, 216, 230, 0.1);
+
+/* Blue */
+--blue: rgba(0, 0, 255, 1);
+--blue-90: rgba(0, 0, 255, 0.9);
+--blue-75: rgba(0, 0, 255, 0.75);
+--blue-50: rgba(0, 0, 255, 0.5);
+--blue-25: rgba(0, 0, 255, 0.25);
+--blue-10: rgba(0, 0, 255, 0.1);
+
+/* Sky Blue */
+--sky-blue: rgba(135, 206, 235, 1);
+--sky-blue-90: rgba(135, 206, 235, 0.9);
+--sky-blue-75: rgba(135, 206, 235, 0.75);
+--sky-blue-50: rgba(135, 206, 235, 0.5);
+--sky-blue-25: rgba(135, 206, 235, 0.25);
+--sky-blue-10: rgba(135, 206, 235, 0.1);
+
+/* Royal Blue */
+--royal-blue: rgba(65, 105, 225, 1);
+--royal-blue-90: rgba(65, 105, 225, 0.9);
+--royal-blue-75: rgba(65, 105, 225, 0.75);
+--royal-blue-50: rgba(65, 105, 225, 0.5);
+--royal-blue-25: rgba(65, 105, 225, 0.25);
+--royal-blue-10: rgba(65, 105, 225, 0.1);
+
+/* Navy */
+--navy: rgba(0, 0, 128, 1);
+--navy-90: rgba(0, 0, 128, 0.9);
+--navy-75: rgba(0, 0, 128, 0.75);
+--navy-50: rgba(0, 0, 128, 0.5);
+--navy-25: rgba(0, 0, 128, 0.25);
+--navy-10: rgba(0, 0, 128, 0.1);
+
+/* Dodger Blue */
+--dodger-blue: rgba(30, 144, 255, 1);
+--dodger-blue-90: rgba(30, 144, 255, 0.9);
+--dodger-blue-75: rgba(30, 144, 255, 0.75);
+--dodger-blue-50: rgba(30, 144, 255, 0.5);
+--dodger-blue-25: rgba(30, 144, 255, 0.25);
+--dodger-blue-10: rgba(30, 144, 255, 0.1);
+
+/* Deep Sky Blue */
+--deep-sky-blue: rgba(0, 191, 255, 1);
+--deep-sky-blue-90: rgba(0, 191, 255, 0.9);
+--deep-sky-blue-75: rgba(0, 191, 255, 0.75);
+--deep-sky-blue-50: rgba(0, 191, 255, 0.5);
+--deep-sky-blue-25: rgba(0, 191, 255, 0.25);
+--deep-sky-blue-10: rgba(0, 191, 255, 0.1);
+
+/* INDIGO */
+
+/* Light Indigo */
+--light-indigo: rgba(153, 153, 255, 1);
+--light-indigo-90: rgba(153, 153, 255, 0.9);
+--light-indigo-75: rgba(153, 153, 255, 0.75);
+--light-indigo-50: rgba(153, 153, 255, 0.5);
+--light-indigo-25: rgba(153, 153, 255, 0.25);
+--light-indigo-10: rgba(153, 153, 255, 0.1);
+
+/* Indigo */
+--indigo: rgba(75, 0, 130, 1);
+--indigo-90: rgba(75, 0, 130, 0.9);
+--indigo-75: rgba(75, 0, 130, 0.75);
+--indigo-50: rgba(75, 0, 130, 0.5);
+--indigo-25: rgba(75, 0, 130, 0.25);
+--indigo-10: rgba(75, 0, 130, 0.1);
+
+/* Deep Indigo */
+--deep-indigo: rgba(49, 0, 98, 1);
+--deep-indigo-90: rgba(49, 0, 98, 0.9);
+--deep-indigo-75: rgba(49, 0, 98, 0.75);
+--deep-indigo-50: rgba(49, 0, 98, 0.5);
+--deep-indigo-25: rgba(49, 0, 98, 0.25);
+--deep-indigo-10: rgba(49, 0, 98, 0.1);
+
+/* Blue Violet */
+--blue-violet: rgba(138, 43, 226, 1);
+--blue-violet-90: rgba(138, 43, 226, 0.9);
+--blue-violet-75: rgba(138, 43, 226, 0.75);
+--blue-violet-50: rgba(138, 43, 226, 0.5);
+--blue-violet-25: rgba(138, 43, 226, 0.25);
+--blue-violet-10: rgba(138, 43, 226, 0.1);
+
+/* Midnight Blue */
+--midnight-blue: rgba(25, 25, 112, 1);
+--midnight-blue-90: rgba(25, 25, 112, 0.9);
+--midnight-blue-75: rgba(25, 25, 112, 0.75);
+--midnight-blue-50: rgba(25, 25, 112, 0.5);
+--midnight-blue-25: rgba(25, 25, 112, 0.25);
+--midnight-blue-10: rgba(25, 25, 112, 0.1);
+
+/* VIOLET */
+
+/* Light Violet */
+--light-violet: rgba(221, 160, 221, 1);
+--light-violet-90: rgba(221, 160, 221, 0.9);
+--light-violet-75: rgba(221, 160, 221, 0.75);
+--light-violet-50: rgba(221, 160, 221, 0.5);
+--light-violet-25: rgba(221, 160, 221, 0.25);
+--light-violet-10: rgba(221, 160, 221, 0.1);
+
+/* Violet */
+--violet: rgba(238, 130, 238, 1);
+--violet-90: rgba(238, 130, 238, 0.9);
+--violet-75: rgba(238, 130, 238, 0.75);
+--violet-50: rgba(238, 130, 238, 0.5);
+--violet-25: rgba(238, 130, 238, 0.25);
+--violet-10: rgba(238, 130, 238, 0.1);
+
+/* Purple */
+--purple: rgba(128, 0, 128, 1);
+--purple-90: rgba(128, 0, 128, 0.9);
+--purple-75: rgba(128, 0, 128, 0.75);
+--purple-50: rgba(128, 0, 128, 0.5);
+--purple-25: rgba(128, 0, 128, 0.25);
+--purple-10: rgba(128, 0, 128, 0.1);
+
+/* Lavender */
+--lavender: rgba(230, 230, 250, 1);
+--lavender-90: rgba(230, 230, 250, 0.9);
+--lavender-75: rgba(230, 230, 250, 0.75);
+--lavender-50: rgba(230, 230, 250, 0.5);
+--lavender-25: rgba(230, 230, 250, 0.25);
+--lavender-10: rgba(230, 230, 250, 0.1);
+
+/* Amethyst */
+--amethyst: rgba(153, 102, 204, 1);
+--amethyst-90: rgba(153, 102, 204, 0.9);
+--amethyst-75: rgba(153, 102, 204, 0.75);
+--amethyst-50: rgba(153, 102, 204, 0.5);
+--amethyst-25: rgba(153, 102, 204, 0.25);
+--amethyst-10: rgba(153, 102, 204, 0.1);
+
+/* Plum */
+--plum: rgba(221, 160, 221, 1);
+--plum-90: rgba(221, 160, 221, 0.9);
+--plum-75: rgba(221, 160, 221, 0.75);
+--plum-50: rgba(221, 160, 221, 0.5);
+--plum-25: rgba(221, 160, 221, 0.25);
+--plum-10: rgba(221, 160, 221, 0.1);
+
+/* Dark Violet */
+--dark-violet: rgba(148, 0, 211, 1);
+--dark-violet-90: rgba(148, 0, 211, 0.9);
+--dark-violet-75: rgba(148, 0, 211, 0.75);
+--dark-violet-50: rgba(148, 0, 211, 0.5);
+--dark-violet-25: rgba(148, 0, 211, 0.25);
+--dark-violet-10: rgba(148, 0, 211, 0.1);
+}
